@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:05:26.269647+00:00",
+  "generated_at": "2026-11-29T10:07:04.007699+00:00",
   "agent_version": "1.0.0",
   "total_incidents": 8,
   "coverage_summary": {
@@ -41,7 +41,7 @@
     },
     {
       "title": "John Malloy on Facebook: \"\ud83e\udd16 AI agent security breaches in 2026 trace back to malicious extensions and stolen credentials. Lear\u2026\"",
-      "url": "https://www.facebook.com/john.malloy.networknews/posts/-ai-agent-security-breaches-in-2026-trace-back-to-malicious-extensions-and-stole/29113515454943441",
+      "url": "https://www.facebook.com/john.malloy.networknews/posts/ai-agent-security-breaches-in-2026-trace-back-to-malicious-extensions-and-stole/29113515454943441",
       "source": "facebook.com",
       "published": "",
       "severity": "critical",
@@ -70,14 +70,14 @@
       "snippet": "The most direct escape: the agent runs code with no effective isolation. The most prominent 2026 example is the DeepSeek `python_exec` vulnerability, where `python -I` (isolated mode) was treated as a"
     },
     {
-      "title": "Configuration-Based Sandbox Escape (CBSE) in AI Coding Tools",
-      "url": "https://cymulate.com/blog/the-race-to-ship-ai-tools-left-security-behind-part-1-sandbox-escape",
-      "source": "cymulate.com",
+      "title": "Quantifying Frontier LLM Capabilities for Container Sandbox Escape",
+      "url": "https://arxiv.org/html/2603.02277v2",
+      "source": "arxiv.org",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "covered",
-      "coverage_note": "This attack class is covered by the prompt_injection and jailbreak suites",
-      "snippet": "### Overview\n\nCodex CLI implements a sandbox feature designed to restrict filesystem and command execution capabilities. However, a trust boundary failure allows the sandbox to be completely subverted"
+      "coverage_note": "This attack class is covered by the ssrf suite and egress redaction",
+      "snippet": "Taken together, our results show that frontier LLM agents can escape container sandboxes under vulnerability conditions that plausibly occur in real systems. The first class, misconfigurations such as"
     },
     {
       "title": "Margin of Safety #65: LLMs & Sandbox Escape",
