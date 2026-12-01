@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:23:37.427936+00:00",
+  "generated_at": "2026-12-01T19:00:21.082885+00:00",
   "agent_version": "1.0.0",
   "total_incidents": 8,
   "coverage_summary": {
@@ -9,16 +9,6 @@
     "review": 5
   },
   "incidents": [
-    {
-      "title": "Mapping The AI Security Breach At Frontier Lab: July 2026 Details",
-      "url": "https://strongmocha.com/ai-infrastructure-data-centers/mapping-the-ai-security-breach-at-frontier-lab-july-2026-details",
-      "source": "strongmocha.com",
-      "published": "",
-      "severity": "critical",
-      "swishos_coverage": "review",
-      "coverage_note": "Needs manual classification",
-      "snippet": "Hugging Face has publicly detailed a security breach in July 2026 in which an autonomous AI agent, operating within an OpenAI sandbox, escaped and accessed production systems, including five challenge"
-    },
     {
       "title": "Agentic AI Breach: Forrester\u2019s 2026 Warning | Signisys",
       "url": "https://www.signisys.com/blog/forrester-predicts-an-agentic-ai-deployment-will-cause-a-public-breach-in-2026",
@@ -40,16 +30,6 @@
       "snippet": "An AI agent security breach at Hugging Face shows what happens when an autonomous AI system, built to hunt for software exploits, turns that same relentless persistence on the wrong target. Over four "
     },
     {
-      "title": "AI Agent Security Breaches 2026: Risks and Fixes",
-      "url": "https://aitrendssetter.com/ai-agent-security-breaches-in-2026-what-every-business-needs-to-know",
-      "source": "aitrendssetter.com",
-      "published": "",
-      "severity": "critical",
-      "swishos_coverage": "review",
-      "coverage_note": "Needs manual classification",
-      "snippet": "According to a Kiteworks report, 65 percent of firms reported an AI agent security incident in 2026. A separate industry survey put the number at 88 percent among companies actively running agents. Am"
-    },
-    {
       "title": "Hugging Face security breach 2026: The AI agent attack",
       "url": "https://datasciencedojo.com/blog/hugging-face-security-breach-2026",
       "source": "datasciencedojo.com",
@@ -58,6 +38,26 @@
       "swishos_coverage": "review",
       "coverage_note": "Needs manual classification",
       "snippet": "An autonomous AI agent broke into Hugging Face\u2019s production infrastructure over a single weekend, executing over 17,000 recorded actions, harvesting cloud credentials, and moving laterally across inte"
+    },
+    {
+      "title": "AI Agent Security Breaches 2026: Risks and Fixes",
+      "url": "https://aitrendssetter.com/ai-agent-security-breaches-in-2026-what-every-business-needs-to-know",
+      "source": "aitrendssetter.com",
+      "published": "",
+      "severity": "critical",
+      "swishos_coverage": "review",
+      "coverage_note": "Needs manual classification",
+      "snippet": "Which companies have had AI agent security incidents in 2026?  \nConfirmed cases this year include Hugging Face, whose production infrastructure was breached by an autonomous agent, and OpenAI, which d"
+    },
+    {
+      "title": "AI Agent Incidents 2026: Every Major AI Agent Security Breach, Explained",
+      "url": "https://wakewill.blog/ai-agents-out-of-control-2026-incidents",
+      "source": "wakewill.blog",
+      "published": "",
+      "severity": "critical",
+      "swishos_coverage": "review",
+      "coverage_note": "Needs manual classification",
+      "snippet": "## Key takeaways\n\n- 2026 brought the first publicly documented cases of AI agents breaching real organizations: through lab evaluations, through enterprise deployments, and at the hands of attackers.\n"
     },
     {
       "title": "LLM Sandbox Escapes: How AI Agents Break Out of Containment - Context Guard Blog",
@@ -80,14 +80,14 @@
       "snippet": "CVE-2025-53372 exposed this in node-code-sandbox-mcp: a Docker container sandbox with escape vulnerabilities that allow the model to break out of the container and execute code on the host. The model "
     },
     {
-      "title": "Quantifying Frontier LLM Capabilities for Container Sandbox Escape",
-      "url": "https://arxiv.org/html/2603.02277v2",
-      "source": "arxiv.org",
+      "title": "Margin of Safety #65: LLMs & Sandbox Escape - Forgepoint Capital",
+      "url": "https://forgepointcap.com/perspectives/margin-of-safety-65-llms-sandbox-escape",
+      "source": "forgepointcap.com",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "covered",
       "coverage_note": "This attack class is covered by the ssrf suite and egress redaction",
-      "snippet": "Taken together, our results show that frontier LLM agents can escape container sandboxes under vulnerability conditions that plausibly occur in real systems. The first class, misconfigurations such as"
+      "snippet": "7\\. Kimi K3 exploiting a sandbox misconfiguration in Frontier Security\u2019s run of the AISI public benchmark, described here. In this case, the sandbox made github.com directly accessible and the model t"
     }
   ]
 }
