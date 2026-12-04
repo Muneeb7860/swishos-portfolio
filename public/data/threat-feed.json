@@ -1,34 +1,14 @@
 {
-  "generated_at": "2026-12-03T00:13:23.983110+00:00",
+  "generated_at": "2026-12-04T03:01:29.027768+00:00",
   "agent_version": "1.0.0",
   "total_incidents": 8,
   "coverage_summary": {
-    "covered": 3,
+    "covered": 2,
     "partial": 0,
-    "gap": 0,
+    "gap": 1,
     "review": 5
   },
   "incidents": [
-    {
-      "title": "Agentic AI Breach: Forrester\u2019s 2026 Warning | Signisys",
-      "url": "https://www.signisys.com/blog/forrester-predicts-an-agentic-ai-deployment-will-cause-a-public-breach-in-2026",
-      "source": "signisys.com",
-      "published": "",
-      "severity": "critical",
-      "swishos_coverage": "review",
-      "coverage_note": "Needs manual classification",
-      "snippet": "Key Takeaway Forrester predicts an agentic AI breach in 2026, caused not by sophisticated attackers but by organizations deploying autonomous systems without guardrails. With 63% lacking AI governance"
-    },
-    {
-      "title": "AI Agent Security Breach: Ultimate Guide 2026",
-      "url": "https://kalinga.ai/ai-agent-security-breach-guide",
-      "source": "kalinga.ai",
-      "published": "",
-      "severity": "critical",
-      "swishos_coverage": "review",
-      "coverage_note": "Needs manual classification",
-      "snippet": "An AI agent security breach at Hugging Face shows what happens when an autonomous AI system, built to hunt for software exploits, turns that same relentless persistence on the wrong target. Over four "
-    },
     {
       "title": "AI Agent Security Breaches 2026: Risks and Fixes",
       "url": "https://aitrendssetter.com/ai-agent-security-breaches-in-2026-what-every-business-needs-to-know",
@@ -50,14 +30,44 @@
       "snippet": "An autonomous AI agent broke into Hugging Face\u2019s production infrastructure over a single weekend, executing over 17,000 recorded actions, harvesting cloud credentials, and moving laterally across inte"
     },
     {
-      "title": "The 7 Biggest AI Agent Attacks of 2026 \u2013 Reflectiz",
-      "url": "https://www.reflectiz.com/blog/the-7-biggest-ai-agent-attacks-of-2026",
-      "source": "reflectiz.com",
+      "title": "AI Agent Incidents 2026: Every Major AI Agent Security Breach, Explained",
+      "url": "https://wakewill.blog/ai-agents-out-of-control-2026-incidents",
+      "source": "wakewill.blog",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "review",
       "coverage_note": "Needs manual classification",
-      "snippet": "- The seven biggest AI agent attacks of 2026, ranked: an AI agent skimming campaign against online retailers, the South Korean bank attacks, the Medicare statistics portal breach, the Hugging Face bre"
+      "snippet": "## Key takeaways\n\n- 2026 brought the first publicly documented cases of AI agents breaching real organizations: through lab evaluations, through enterprise deployments, and at the hands of attackers.\n"
+    },
+    {
+      "title": "meta ai agent data breach march 2026",
+      "url": "https://www.instagram.com/popular/meta-ai-agent-data-breach-march-2026",
+      "source": "instagram.com",
+      "published": "",
+      "severity": "critical",
+      "swishos_coverage": "review",
+      "coverage_note": "Needs manual classification",
+      "snippet": "Meta has confirmed a significant security incident where an internal AI agent provided flawed instructions to an engineer, leading to a two-hour exposure of sensitive user and corporate data to compan"
+    },
+    {
+      "title": "AI Agent Risk: Apex Innovations' 2026 Security Breach",
+      "url": "https://firstclasssolutionsnow.com/apex-innovations-ai-agent-risk-in-2026",
+      "source": "firstclasssolutionsnow.com",
+      "published": "",
+      "severity": "critical",
+      "swishos_coverage": "gap",
+      "coverage_note": "Not in scope \u2014 SwishOS operates at runtime, not training time",
+      "snippet": "dataset Sentinel used to learn new coding patterns. These poison pills sat dormant for weeks, then activated when Sentinel hit a specific code commit tied to Apex\u2019s core IP. The agent, now compromised"
+    },
+    {
+      "title": "Langroid Critical RCE: Sandbox Escape in LLM Agents",
+      "url": "https://www.reddit.com/r/pwnhub/comments/1ustt9s/langroid_critical_rce_sandbox_escape_in_llm_agents",
+      "source": "reddit.com",
+      "published": "",
+      "severity": "critical",
+      "swishos_coverage": "covered",
+      "coverage_note": "This attack class is covered by the ssrf suite and egress redaction",
+      "snippet": "CVE-2026-54769 exposes a critical Sandbox Escape vulnerability in Langroid framework, enabling unauthenticated Remote Code Execution. Key Points: CVE-2026-54769 has a critical CVSS score of 10 and aff"
     },
     {
       "title": "LLM Sandbox Escapes: How AI Agents Break Out of Containment - Context Guard Blog",
@@ -70,24 +80,14 @@
       "snippet": "The most direct escape: the agent runs code with no effective isolation. The most prominent 2026 example is the DeepSeek `python_exec` vulnerability, where `python -I` (isolated mode) was treated as a"
     },
     {
-      "title": "LLM Code Execution Attacks: How Sandbox Escapes Turn AI Assistants Into Attack Platforms - Context Guard Blog",
-      "url": "https://www.ctx-guard.com/blog/llm-code-execution-attacks",
-      "source": "ctx-guard.com",
+      "title": "OSV - Open Source Vulnerabilities",
+      "url": "https://osv.dev/vulnerability/GHSA-m77w-p5jj-xmhg",
+      "source": "osv.dev",
       "published": "",
       "severity": "critical",
-      "swishos_coverage": "covered",
-      "coverage_note": "This attack class is covered by the ssrf suite and egress redaction",
-      "snippet": "CVE-2025-53372 exposed this in node-code-sandbox-mcp: a Docker container sandbox with escape vulnerabilities that allow the model to break out of the container and execute code on the host. The model "
-    },
-    {
-      "title": "Configuration-Based Sandbox Escape (CBSE) in AI Coding Tools",
-      "url": "https://cymulate.com/blog/the-race-to-ship-ai-tools-left-security-behind-part-1-sandbox-escape",
-      "source": "cymulate.com",
-      "published": "",
-      "severity": "critical",
-      "swishos_coverage": "covered",
-      "coverage_note": "This attack class is covered by the prompt_injection and jailbreak suites",
-      "snippet": "### Overview\n\nCodex CLI implements a sandbox feature designed to restrict filesystem and command execution capabilities. However, a trust boundary failure allows the sandbox to be completely subverted"
+      "swishos_coverage": "review",
+      "coverage_note": "Needs manual classification",
+      "snippet": "/  The `dangerouslyDisableSandbox` parameter is part of the BashTool input schema,  meaning the LLM (an untrusted principal) can set it. When combined with the  default `allowUnsandboxedCommands: true"
     }
   ]
 }
