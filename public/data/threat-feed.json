@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-12-04T03:01:29.027768+00:00",
+  "generated_at": "2026-12-05T10:27:46.304534+00:00",
   "agent_version": "1.0.0",
   "total_incidents": 8,
   "coverage_summary": {
     "covered": 2,
     "partial": 0,
-    "gap": 1,
-    "review": 5
+    "gap": 0,
+    "review": 6
   },
   "incidents": [
+    {
+      "title": "5 Real AI Agent Security Breaches in 2026 and Their Lessons",
+      "url": "https://www.beam.ai/agentic-insights/ai-agent-security-breaches-2026-lessons",
+      "source": "beam.ai",
+      "published": "",
+      "severity": "critical",
+      "swishos_coverage": "review",
+      "coverage_note": "Needs manual classification",
+      "snippet": "HiddenLayer's 2026 AI Threat Landscape Report found that autonomous agents now account for 1 in 8 reported AI breaches. 76% of organizations cite shadow AI as a growing problem. Malware in public mode"
+    },
     {
       "title": "AI Agent Security Breaches 2026: Risks and Fixes",
       "url": "https://aitrendssetter.com/ai-agent-security-breaches-in-2026-what-every-business-needs-to-know",
@@ -50,16 +60,6 @@
       "snippet": "Meta has confirmed a significant security incident where an internal AI agent provided flawed instructions to an engineer, leading to a two-hour exposure of sensitive user and corporate data to compan"
     },
     {
-      "title": "AI Agent Risk: Apex Innovations' 2026 Security Breach",
-      "url": "https://firstclasssolutionsnow.com/apex-innovations-ai-agent-risk-in-2026",
-      "source": "firstclasssolutionsnow.com",
-      "published": "",
-      "severity": "critical",
-      "swishos_coverage": "gap",
-      "coverage_note": "Not in scope \u2014 SwishOS operates at runtime, not training time",
-      "snippet": "dataset Sentinel used to learn new coding patterns. These poison pills sat dormant for weeks, then activated when Sentinel hit a specific code commit tied to Apex\u2019s core IP. The agent, now compromised"
-    },
-    {
       "title": "Langroid Critical RCE: Sandbox Escape in LLM Agents",
       "url": "https://www.reddit.com/r/pwnhub/comments/1ustt9s/langroid_critical_rce_sandbox_escape_in_llm_agents",
       "source": "reddit.com",
@@ -71,7 +71,7 @@
     },
     {
       "title": "LLM Sandbox Escapes: How AI Agents Break Out of Containment - Context Guard Blog",
-      "url": "https://ctx-guard.com/blog/llm-sandbox-escapes",
+      "url": "https://www.ctx-guard.com/blog/llm-sandbox-escapes",
       "source": "ctx-guard.com",
       "published": "",
       "severity": "critical",
@@ -80,9 +80,9 @@
       "snippet": "The most direct escape: the agent runs code with no effective isolation. The most prominent 2026 example is the DeepSeek `python_exec` vulnerability, where `python -I` (isolated mode) was treated as a"
     },
     {
-      "title": "OSV - Open Source Vulnerabilities",
-      "url": "https://osv.dev/vulnerability/GHSA-m77w-p5jj-xmhg",
-      "source": "osv.dev",
+      "title": "CVE-2026-42074 vulnerability: critical-severity\u2026 | Corgea",
+      "url": "https://corgea.com/advisories/vulnerabilities/CVE-2026-42074",
+      "source": "corgea.com",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "review",
