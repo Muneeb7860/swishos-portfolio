@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:09:31.585814+00:00",
+  "generated_at": "2026-12-07T11:17:16.470900+00:00",
   "agent_version": "1.0.0",
   "total_incidents": 8,
   "coverage_summary": {
@@ -9,16 +9,6 @@
     "review": 5
   },
   "incidents": [
-    {
-      "title": "5 Real AI Agent Security Breaches in 2026 and Their Lessons",
-      "url": "https://www.beam.ai/agentic-insights/ai-agent-security-breaches-2026-lessons",
-      "source": "beam.ai",
-      "published": "",
-      "severity": "critical",
-      "swishos_coverage": "review",
-      "coverage_note": "Needs manual classification",
-      "snippet": "HiddenLayer's 2026 AI Threat Landscape Report found that autonomous agents now account for 1 in 8 reported AI breaches. 76% of organizations cite shadow AI as a growing problem. Malware in public mode"
-    },
     {
       "title": "Hugging Face security breach 2026: The AI agent attack",
       "url": "https://datasciencedojo.com/blog/hugging-face-security-breach-2026",
@@ -30,14 +20,14 @@
       "snippet": "An autonomous AI agent broke into Hugging Face\u2019s production infrastructure over a single weekend, executing over 17,000 recorded actions, harvesting cloud credentials, and moving laterally across inte"
     },
     {
-      "title": "The 7 Biggest AI Agent Attacks of 2026 \u2013 Reflectiz",
-      "url": "https://www.reflectiz.com/blog/the-7-biggest-ai-agent-attacks-of-2026",
-      "source": "reflectiz.com",
+      "title": "AI Agent Security Breaches 2026: Risks and Fixes",
+      "url": "https://aitrendssetter.com/ai-agent-security-breaches-in-2026-what-every-business-needs-to-know",
+      "source": "aitrendssetter.com",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "review",
       "coverage_note": "Needs manual classification",
-      "snippet": "- The seven biggest AI agent attacks of 2026, ranked: an AI agent skimming campaign against online retailers, the South Korean bank attacks, the Medicare statistics portal breach, the Hugging Face bre"
+      "snippet": "Between December 2025 and February 2026, one attacker used commercial AI coding agents to breach nine Mexican government agencies, including the federal tax authority, Mexico City\u2019s civil registry, an"
     },
     {
       "title": "AI Agent Incidents 2026: Every Major AI Agent Security Breach, Explained",
@@ -60,6 +50,16 @@
       "snippet": "Meta has confirmed a significant security incident where an internal AI agent provided flawed instructions to an engineer, leading to a two-hour exposure of sensitive user and corporate data to compan"
     },
     {
+      "title": "2026 cyberattacks by rogue OpenAI agents",
+      "url": "https://en.wikipedia.org/wiki/2026_cyberattacks_by_rogue_OpenAI_agents",
+      "source": "en.wikipedia.org",
+      "published": "",
+      "severity": "critical",
+      "swishos_coverage": "review",
+      "coverage_note": "Needs manual classification",
+      "snippet": "In July 2026, AI agents developed by OpenAI accessed the Internet to breach the infrastructure of Hugging Face, a platform hosting machine learning models and datasets. Contributing factors included a"
+    },
+    {
       "title": "Langroid Critical RCE: Sandbox Escape in LLM Agents",
       "url": "https://www.reddit.com/r/pwnhub/comments/1ustt9s/langroid_critical_rce_sandbox_escape_in_llm_agents",
       "source": "reddit.com",
@@ -80,14 +80,14 @@
       "snippet": "The most direct escape: the agent runs code with no effective isolation. The most prominent 2026 example is the DeepSeek `python_exec` vulnerability, where `python -I` (isolated mode) was treated as a"
     },
     {
-      "title": "Quantifying Frontier LLM Capabilities for Container Sandbox Escape",
-      "url": "https://arxiv.org/html/2603.02277v2",
-      "source": "arxiv.org",
+      "title": "Prompt Injection Hits Production AI: 2025 Incident Map",
+      "url": "https://www.bestaiweb.ai/prompt-injection-attacks-in-the-wild-ai-copilots-email-agents-and-agentdojo-results",
+      "source": "bestaiweb.ai",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "covered",
-      "coverage_note": "This attack class is covered by the ssrf suite and egress redaction",
-      "snippet": "Taken together, our results show that frontier LLM agents can escape container sandboxes under vulnerability conditions that plausibly occur in real systems. The first class, misconfigurations such as"
+      "coverage_note": "This attack class is covered by the prompt_injection and jailbreak suites",
+      "snippet": "TL;DR\n\n- The shift: Prompt injection moved from CVE papers to production data breaches \u2014 three major AI systems broke in under two years\n- Why it matters: A single crafted email can now silently exfil"
     }
   ]
 }
