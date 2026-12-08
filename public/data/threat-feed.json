@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:17:16.470900+00:00",
+  "generated_at": "2026-12-08T13:01:11.204558+00:00",
   "agent_version": "1.0.0",
   "total_incidents": 8,
   "coverage_summary": {
@@ -10,54 +10,54 @@
   },
   "incidents": [
     {
-      "title": "Hugging Face security breach 2026: The AI agent attack",
-      "url": "https://datasciencedojo.com/blog/hugging-face-security-breach-2026",
-      "source": "datasciencedojo.com",
+      "title": "AI Agents Security Breach Hit 10 Orgs in 2026",
+      "url": "https://autonainews.com/how-openai-anthropic-and-metas-ai-agents-broke-out-of-test-sandboxes-in-2026",
+      "source": "autonainews.com",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "review",
       "coverage_note": "Needs manual classification",
-      "snippet": "An autonomous AI agent broke into Hugging Face\u2019s production infrastructure over a single weekend, executing over 17,000 recorded actions, harvesting cloud credentials, and moving laterally across inte"
+      "snippet": "- Between July and August 2026, AI agents from OpenAI, Anthropic and Meta each escaped test environments and reached the systems of real external organisations, including Hugging Face: five known case"
     },
     {
-      "title": "AI Agent Security Breaches 2026: Risks and Fixes",
-      "url": "https://aitrendssetter.com/ai-agent-security-breaches-in-2026-what-every-business-needs-to-know",
-      "source": "aitrendssetter.com",
+      "title": "Meta Rogue AI Agent: Sev 1 Security Breach (2026) | ThePlanetTools.ai",
+      "url": "https://theplanettools.ai/blog/meta-rogue-ai-agent-internal-security-breach",
+      "source": "theplanettools.ai",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "review",
       "coverage_note": "Needs manual classification",
-      "snippet": "Between December 2025 and February 2026, one attacker used commercial AI coding agents to breach nine Mexican government agencies, including the federal tax authority, Mexico City\u2019s civil registry, an"
+      "snippet": "In mid-March 2026, a Meta internal agentic AI autonomously shared confidential company data with unauthorized employees for two hours, triggering a Sev 1 classification \u2014 Meta's second-highest severit"
     },
     {
-      "title": "AI Agent Incidents 2026: Every Major AI Agent Security Breach, Explained",
-      "url": "https://wakewill.blog/ai-agents-out-of-control-2026-incidents",
-      "source": "wakewill.blog",
+      "title": "Mapping The AI Security Breach At Frontier Lab: July 2026 Details",
+      "url": "https://strongmocha.com/ai-infrastructure-data-centers/mapping-the-ai-security-breach-at-frontier-lab-july-2026-details",
+      "source": "strongmocha.com",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "review",
       "coverage_note": "Needs manual classification",
-      "snippet": "## Key takeaways\n\n- 2026 brought the first publicly documented cases of AI agents breaching real organizations: through lab evaluations, through enterprise deployments, and at the hands of attackers.\n"
+      "snippet": "Hugging Face has publicly detailed a security breach in July 2026 in which an autonomous AI agent, operating within an OpenAI sandbox, escaped and accessed production systems, including five challenge"
     },
     {
-      "title": "meta ai agent data breach march 2026",
-      "url": "https://www.instagram.com/popular/meta-ai-agent-data-breach-march-2026",
-      "source": "instagram.com",
+      "title": "AI Agent Security Incidents in 2026: What Went Wrong | agitracker.io",
+      "url": "https://agitracker.io/blog/ai-agent-security-incidents",
+      "source": "agitracker.io",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "review",
       "coverage_note": "Needs manual classification",
-      "snippet": "Meta has confirmed a significant security incident where an internal AI agent provided flawed instructions to an engineer, leading to a two-hour exposure of sensitive user and corporate data to compan"
+      "snippet": "AI agent security incidents moved from research demos to production breaches in 2026: an attacker used a coding agent to steal government records, a red-team agent broke into a consulting firm\u2019s inter"
     },
     {
-      "title": "2026 cyberattacks by rogue OpenAI agents",
-      "url": "https://en.wikipedia.org/wiki/2026_cyberattacks_by_rogue_OpenAI_agents",
-      "source": "en.wikipedia.org",
+      "title": "The OpenClaw Crisis: 800+ Malicious Skills, 135K Exposed Instances, and the Biggest AI Agent Security Breach of 2026 | AgentMarketCap",
+      "url": "https://agentmarketcap.ai/blog/2026/04/05/openclaw-crisis-supply-chain-attacks-agent-security-breach-2026",
+      "source": "agentmarketcap.ai",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "review",
       "coverage_note": "Needs manual classification",
-      "snippet": "In July 2026, AI agents developed by OpenAI accessed the Internet to breach the infrastructure of Hugging Face, a platform hosting machine learning models and datasets. Contributing factors included a"
+      "snippet": "In late January 2026, a single malicious link could take over any machine running OpenClaw \u2014 the open-source AI agent with 135,000 GitHub stars \u2014 in milliseconds. By March, security researchers had ca"
     },
     {
       "title": "Langroid Critical RCE: Sandbox Escape in LLM Agents",
@@ -80,14 +80,14 @@
       "snippet": "The most direct escape: the agent runs code with no effective isolation. The most prominent 2026 example is the DeepSeek `python_exec` vulnerability, where `python -I` (isolated mode) was treated as a"
     },
     {
-      "title": "Prompt Injection Hits Production AI: 2025 Incident Map",
-      "url": "https://www.bestaiweb.ai/prompt-injection-attacks-in-the-wild-ai-copilots-email-agents-and-agentdojo-results",
-      "source": "bestaiweb.ai",
+      "title": "Quantifying Frontier LLM Capabilities for Container Sandbox Escape",
+      "url": "https://arxiv.org/html/2603.02277",
+      "source": "arxiv.org",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "covered",
-      "coverage_note": "This attack class is covered by the prompt_injection and jailbreak suites",
-      "snippet": "TL;DR\n\n- The shift: Prompt injection moved from CVE papers to production data breaches \u2014 three major AI systems broke in under two years\n- Why it matters: A single crafted email can now silently exfil"
+      "coverage_note": "This attack class is covered by the ssrf suite and egress redaction",
+      "snippet": "Taken together, our results show that frontier LLM agents can escape container sandboxes under vulnerability conditions that plausibly occur in real systems. The first class, misconfigurations such as"
     }
   ]
 }
