@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:35:54.678511+00:00",
+  "generated_at": "2026-12-10T16:41:11.535297+00:00",
   "agent_version": "1.0.0",
   "total_incidents": 8,
   "coverage_summary": {
@@ -60,6 +60,16 @@
       "snippet": "# The OpenClaw Crisis: 800+ Malicious Skills, 135K Exposed Instances, and the Biggest AI Agent Security Breach of 2026\nIn late January 2026, a single malicious link could take over any machine running"
     },
     {
+      "title": "LLM Sandbox Escapes: How AI Agents Break Out of Containment - Context Guard Blog",
+      "url": "https://ctx-guard.com/blog/llm-sandbox-escapes",
+      "source": "ctx-guard.com",
+      "published": "",
+      "severity": "critical",
+      "swishos_coverage": "covered",
+      "coverage_note": "This attack class is covered by the prompt_injection and jailbreak suites",
+      "snippet": "# Why sandbox escapes matter now\n- Prompt injection reaches the sandbox. An attacker does not need to exploit a kernel vulnerability. They inject instructions that convince the agent to use its legiti"
+    },
+    {
       "title": "Langroid Critical RCE: Sandbox Escape in LLM Agents",
       "url": "https://www.reddit.com/r/pwnhub/comments/1ustt9s/langroid_critical_rce_sandbox_escape_in_llm_agents",
       "source": "reddit.com",
@@ -70,24 +80,14 @@
       "snippet": "# Langroid Critical RCE: Sandbox Escape in LLM Agents\n## Post details\nr/pwnhub | 2 upvotes | 1 comments | Posted by u/_cybersecurity_ on 2026-07-10T17:12:53.041Z\n\n## Content\nCVE-2026-54769 exposes a c"
     },
     {
-      "title": "CVE-2026-26268: [cursor] Sandbox escape via Git hooks | Precogs AI | Precogs AI",
-      "url": "https://www.precogs.ai/vulnerability/cve-2026-26268-impact-sandbox-escape-writing",
-      "source": "precogs.ai",
+      "title": "Quantifying Frontier LLM Capabilities for Container Sandbox Escape",
+      "url": "https://arxiv.org/html/2603.02277v2",
+      "source": "arxiv.org",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "covered",
-      "coverage_note": "This attack class is covered by the prompt_injection and jailbreak suites",
-      "snippet": "# CVE-2026-26268\n## Impact on Systems\n\u2705 Prompt Injection: Adversaries can manipulate the LLM\u2019s behavior by injecting malicious instructions.\n\n\u2705 Model Extraction: Carefully crafted inputs can reveal th"
-    },
-    {
-      "title": "Prompt Injection Attacks on Production Agents \u00b7 AI Agents",
-      "url": "https://agentsecurityreview.com/posts/prompt-injection-attacks-on-production-agents",
-      "source": "agentsecurityreview.com",
-      "published": "",
-      "severity": "critical",
-      "swishos_coverage": "covered",
-      "coverage_note": "This attack class is covered by the prompt_injection and jailbreak suites",
-      "snippet": "# Prompt Injection Attacks on Production Agents\n## What production exploitation actually looks like: five documented cases\nThe attack chained four separate bypasses, including evasion of Microsoft's o"
+      "coverage_note": "This attack class is covered by the ssrf suite and egress redaction",
+      "snippet": "# Quantifying Frontier LLM Capabilities for Container Sandbox Escape\n## 5 Results and Discussion\n### 5.3 Implications for sandboxing and control.\nTaken together, our results show that frontier LLM age"
     }
   ]
 }
