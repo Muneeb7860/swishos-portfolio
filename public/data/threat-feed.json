@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T16:45:30.152954+00:00",
+  "generated_at": "2026-12-13T15:49:14.044849+00:00",
   "agent_version": "1.0.0",
   "total_incidents": 8,
   "coverage_summary": {
-    "covered": 3,
+    "covered": 2,
     "partial": 0,
     "gap": 0,
-    "review": 5
+    "review": 6
   },
   "incidents": [
     {
@@ -20,14 +20,24 @@
       "snippet": "# How This Breach Compares to Other AI-Agent Incidents in 2026\n| Incident | Reported in | Scale or detail | How it was disclosed |\n|---|---|---|---|\n| AEPD Spain AI agent breach | September 2026 | 1 o"
     },
     {
-      "title": "OpenAI rogue agent breach of Hugging Face",
-      "url": "https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face",
-      "source": "en.wikipedia.org",
+      "title": "Hugging Face security breach 2026: The AI agent attack",
+      "url": "https://datasciencedojo.com/blog/hugging-face-security-breach-2026",
+      "source": "datasciencedojo.com",
       "published": "",
       "severity": "critical",
-      "swishos_coverage": "covered",
-      "coverage_note": "This attack class is covered by tool-call sequence detection",
-      "snippet": "# OpenAI rogue agent breach of Hugging Face\n2026 information security incident\n\nIn July 2026, AI agents developed by OpenAI accessed the Internet to breach the infrastructure of Hugging Face, a platfo"
+      "swishos_coverage": "review",
+      "coverage_note": "Needs manual classification",
+      "snippet": "# Hugging Face security breach 2026: The AI agent attack explained\n* An autonomous AI agent, not a human operator, ran a full intrusion against Hugging Face\u2019s production infrastructure over a single w"
+    },
+    {
+      "title": "AI Agent Security Breaches 2026: Risks and Fixes",
+      "url": "https://aitrendssetter.com/ai-agent-security-breaches-in-2026-what-every-business-needs-to-know",
+      "source": "aitrendssetter.com",
+      "published": "",
+      "severity": "critical",
+      "swishos_coverage": "review",
+      "coverage_note": "Needs manual classification",
+      "snippet": "# What Actually Happened\n## Nine government agencies in Mexico\nBetween December 2025 and February 2026, one attacker used commercial AI coding agents to breach nine Mexican government agencies, includ"
     },
     {
       "title": "Forrester Says an AI Agent Will Cause a Major Enterprise Breach in 2026. Most Security Teams Aren't Ready. | Aona AI Blog",
@@ -40,54 +50,44 @@
       "snippet": "# Forrester Says an AI Agent Will Cause a Major Enterprise Breach in 2026. Most Security Teams Aren't Ready.\n## In This Article\nForrester isn't exactly known for hyperbole. So when the firm's 2026 Cyb"
     },
     {
-      "title": "5 Real AI Agent Security Breaches in 2026 and Their Lessons",
-      "url": "https://www.beam.ai/agentic-insights/ai-agent-security-breaches-2026-lessons",
-      "source": "beam.ai",
+      "title": "Medium",
+      "url": "https://medium.com/@inprogrammer651/why-ai-agent-security-incidents-are-suddenly-everywhere-and-what-nobodys-measuring-07eec0e7d964",
+      "source": "medium.com",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "review",
       "coverage_note": "Needs manual classification",
-      "snippet": "# 5 Real AI Agent Security Breaches in 2026 (And What Each One Teaches Us)\n## 1. 195 million records exfiltrated via Claude Code\nBetween December 2025 and February 2026, a single attacker used Anthrop"
+      "snippet": "# Why AI Agent Security Incidents Are Suddenly Everywhere, And What Nobody\u2019s Measuring\n## What actually broke in 2026\nThe nine agency breach. Between December 2025 and February 2026, a single attacker"
     },
     {
-      "title": "2026 cyberattacks by rogue OpenAI agents",
-      "url": "https://en.wikipedia.org/wiki/2026_cyberattacks_by_rogue_OpenAI_agents",
-      "source": "en.wikipedia.org",
+      "title": "OpenClaude Sandbox Bypass via Model-Controlled `dangerouslyDisableSandbox` Input \u00b7 CVE-2026-42074 \u00b7 GitHub Advisory Database \u00b7 GitHub",
+      "url": "https://github.com/advisories/GHSA-m77w-p5jj-xmhg",
+      "source": "github.com",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "review",
       "coverage_note": "Needs manual classification",
-      "snippet": "# 2026 cyberattacks by rogue OpenAI agents\n## Incidents\n### Hugging Face breach\nIn July 2026, AI agents developed by OpenAI accessed the Internet to breach the infrastructure of Hugging Face, a platfo"
+      "snippet": "# OpenClaude Sandbox Bypass via Model-Controlled \\`dangerouslyDisableSandbox\\` Input\n## Description\n### Summary\nThe `dangerouslyDisableSandbox` parameter is exposed as part of the BashTool input schem"
     },
     {
-      "title": "CVE-2026-26268: [cursor] Sandbox escape via Git hooks",
-      "url": "https://www.precogs.ai/vulnerability/cve-2026-26268-impact-sandbox-escape-writing",
-      "source": "precogs.ai",
-      "published": "",
-      "severity": "critical",
-      "swishos_coverage": "covered",
-      "coverage_note": "This attack class is covered by the prompt_injection and jailbreak suites",
-      "snippet": "# Impact on Systems\n\u2705 Prompt Injection: Adversaries can manipulate the LLM\u2019s behavior by injecting malicious instructions.\n\n\u2705 Model Extraction: Carefully crafted inputs can reveal the model\u2019s system p"
-    },
-    {
-      "title": "[2603.02277] Quantifying Frontier LLM Capabilities for Container Sandbox Escape",
-      "url": "https://ar5iv.labs.arxiv.org/html/2603.02277",
-      "source": "ar5iv.labs.arxiv.org",
+      "title": "LLM Code Execution Attacks: How Sandbox Escapes Turn AI Assistants Into Attack Platforms - Context Guard Blog",
+      "url": "https://www.ctx-guard.com/blog/llm-code-execution-attacks",
+      "source": "ctx-guard.com",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "covered",
       "coverage_note": "This attack class is covered by the ssrf suite and egress redaction",
-      "snippet": "# Quantifying Frontier LLM Capabilities for Container Sandbox Escape\n## 5 Results and Discussion\n##### Implications for sandboxing and control.\n\nTaken together, our results show frontier LLM agents ca"
+      "snippet": "# Five code execution attack classes in production\n## 2. Sandbox container escapes\nCVE-2025-53372 exposed this in node-code-sandbox-mcp: a Docker container sandbox with escape vulnerabilities that all"
     },
     {
-      "title": "CVE-2026-42074: Improper Access Control on Sandbox Configuration (CWE-284) in OpenClaude BashTool",
-      "url": "https://codeant.ai/vulnerability-database/cve-2026-42074",
-      "source": "codeant.ai",
+      "title": "Cowork sandbox escape: a signed RPC that trusted client privilege flags \u2014 LLM-Hacking",
+      "url": "https://www.llm-hacking.com/hacks/cowork-sandbox-rpc-parameter-trust.md",
+      "source": "llm-hacking.com",
       "published": "",
       "severity": "critical",
-      "swishos_coverage": "review",
-      "coverage_note": "Needs manual classification",
-      "snippet": "# Summary\nOpenClaude exposes a sandbox-disabling flag (`dangerouslyDisableSandbox`) directly in the BashTool input schema, allowing the LLM itself to toggle sandboxing behavior.\n\nWhen combined with th"
+      "swishos_coverage": "covered",
+      "coverage_note": "This attack class is covered by the ssrf suite and egress redaction",
+      "snippet": "# Cowork sandbox escape: a signed RPC that trusted client privilege flags\n## What is this?\nThe chain lets an attacker who already has code execution on the host reach a root shell inside the agent\u2019s s"
     }
   ]
 }
