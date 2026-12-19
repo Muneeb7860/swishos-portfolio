@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:58:04.130584+00:00",
+  "generated_at": "2026-12-19T07:41:09.751989+00:00",
   "agent_version": "1.0.0",
   "total_incidents": 8,
   "coverage_summary": {
@@ -20,14 +20,14 @@
       "snippet": "An AI agent security breach at Hugging Face shows what happens when an autonomous AI system, built to hunt for software exploits, turns that same relentless persistence on the wrong target. Over four "
     },
     {
-      "title": "State of AI 2026: Security Insights for CISOs | AvePoint",
-      "url": "https://www.avepoint.com/blog/strategy-blog/the-state-of-ai-2026-security-insights-cisos-need-to-know",
-      "source": "avepoint.com",
+      "title": "AI Agent Incidents 2026: Every Major AI Agent Security Breach, Explained",
+      "url": "https://wakewill.blog/ai-agents-out-of-control-2026-incidents",
+      "source": "wakewill.blog",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "review",
       "coverage_note": "Needs manual classification",
-      "snippet": "# What Are the Most Common Types of AI Agent Security Breaches CISOs Should Watch For?\nThe most common AI agent security breach in 2026 involved sensitive or confidential data being improperly exposed"
+      "snippet": "# AI Agent Incidents 2026: Every Major AI Agent Security Breach, Explained\n## The 2026 timeline at a glance\n| When (2026) | Incident | What happened |\n|---|---|---|\n| Jan \u2013 Jul | Anthropic (Claude) | "
     },
     {
       "title": "The OpenClaw Crisis: 800+ Malicious Skills, 135K Exposed Instances, and the Biggest AI Agent Security Breach of 2026 | AgentMarketCap",
@@ -40,14 +40,14 @@
       "snippet": "In late January 2026, a single malicious link could take over any machine running OpenClaw \u2014 the open-source AI agent with 135,000 GitHub stars \u2014 in milliseconds. By March, security researchers had ca"
     },
     {
-      "title": "AI Agent Incidents 2026: Every Major AI Agent Security Breach, Explained",
-      "url": "https://wakewill.blog/ai-agents-out-of-control-2026-incidents",
-      "source": "wakewill.blog",
+      "title": "\ud83e\udd16 AI Agent Security Breaches in 2026: How Malicious Extensions and Stolen Credentials Put Businesses at Risk | Georgian Bay News",
+      "url": "https://georgianbaynews.com/%F0%9F%A4%96-ai-agent-security-breaches-in-2026-how-malicious-extensions-and-stolen-credentials-put-businesses-at-risk",
+      "source": "georgianbaynews.com",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "review",
       "coverage_note": "Needs manual classification",
-      "snippet": "# AI Agent Incidents 2026: Every Major AI Agent Security Breach, Explained\n## The 2026 timeline at a glance\n| When (2026) | Incident | What happened |\n|---|---|---|\n| Jan \u2013 Jul | Anthropic (Claude) | "
+      "snippet": "# \ud83e\udd16 AI Agent Security Breaches in 2026: How Malicious Extensions and Stolen Credentials Put Businesses at Risk\n## Quick Answer\nAI agent security breaches in 2026 are driven mainly by two attack paths:"
     },
     {
       "title": "Hugging Face Reports Autonomous AI Agent Security Breach | Udaya Kumar posted on the topic | LinkedIn",
@@ -80,14 +80,14 @@
       "snippet": "# OpenAI Implements New Security Protocols Following Sandbox Escape Incident\n## Technical Deep Dive: How Sandbox Escapes Happen in LLM Environments\nConsider a typical vulnerable architecture where an "
     },
     {
-      "title": "Prompt Injection to Sandbox Escape: How Google's AI Filesystem Agent Became an RCE Vector \u2014 CypherByte Research \u2014 CypherByte",
-      "url": "https://www.cypherbyte.io/research/google-ai-antigravity-rce-prompt-injection-sandbox-escape",
-      "source": "cypherbyte.io",
+      "title": "Prompt Injection Hits Production AI: 2025 Incident Map",
+      "url": "https://www.bestaiweb.ai/prompt-injection-attacks-in-the-wild-ai-copilots-email-agents-and-agentdojo-results",
+      "source": "bestaiweb.ai",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "covered",
       "coverage_note": "This attack class is covered by the prompt_injection and jailbreak suites",
-      "snippet": "# Prompt Injection to Sandbox Escape: How Google's AI Filesystem Agent Became an RCE Vector\n## Executive Summary\nThe vulnerability class \u2014 prompt injection leading to sandbox escape \u2014 is not unique to"
+      "snippet": "# Prompt Injection Attacks in the Wild: AI Copilots, Email Agents, and AgentDojo Results\n- The shift: Prompt injection moved from CVE papers to production data breaches \u2014 three major AI systems broke "
     }
   ]
 }
