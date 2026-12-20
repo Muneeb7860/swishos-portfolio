@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T07:41:09.751989+00:00",
+  "generated_at": "2026-12-20T07:51:15.028652+00:00",
   "agent_version": "1.0.0",
   "total_incidents": 8,
   "coverage_summary": {
-    "covered": 2,
+    "covered": 1,
     "partial": 0,
     "gap": 0,
-    "review": 6
+    "review": 7
   },
   "incidents": [
     {
@@ -18,6 +18,16 @@
       "swishos_coverage": "review",
       "coverage_note": "Needs manual classification",
       "snippet": "An AI agent security breach at Hugging Face shows what happens when an autonomous AI system, built to hunt for software exploits, turns that same relentless persistence on the wrong target. Over four "
+    },
+    {
+      "title": "State of AI 2026: Security Insights for CISOs | AvePoint",
+      "url": "https://www.avepoint.com/blog/strategy-blog/the-state-of-ai-2026-security-insights-cisos-need-to-know",
+      "source": "avepoint.com",
+      "published": "",
+      "severity": "critical",
+      "swishos_coverage": "review",
+      "coverage_note": "Needs manual classification",
+      "snippet": "# What Are the Most Common Types of AI Agent Security Breaches CISOs Should Watch For?\nThe most common AI agent security breach in 2026 involved sensitive or confidential data being improperly exposed"
     },
     {
       "title": "AI Agent Incidents 2026: Every Major AI Agent Security Breach, Explained",
@@ -50,16 +60,6 @@
       "snippet": "# \ud83e\udd16 AI Agent Security Breaches in 2026: How Malicious Extensions and Stolen Credentials Put Businesses at Risk\n## Quick Answer\nAI agent security breaches in 2026 are driven mainly by two attack paths:"
     },
     {
-      "title": "Hugging Face Reports Autonomous AI Agent Security Breach | Udaya Kumar posted on the topic | LinkedIn",
-      "url": "https://www.linkedin.com/posts/udaya-kumar-024117b_security-incident-disclosure-july-2026-activity-7488154175906816000-rPio",
-      "source": "linkedin.com",
-      "published": "",
-      "severity": "critical",
-      "swishos_coverage": "review",
-      "coverage_note": "Needs manual classification",
-      "snippet": "# Hugging Face Reports Autonomous AI Agent Security Breach\non 16th July 2026, Hugging Face reported a security breach in their production system driven, end to end, by an autonomous AI agent system. T"
-    },
-    {
       "title": "CVE-2026-42074 - Vulnerability Details - OpenCVE",
       "url": "https://opencve.alliance.unm.edu/cve/CVE-2026-42074",
       "source": "opencve.alliance.unm.edu",
@@ -80,14 +80,14 @@
       "snippet": "# OpenAI Implements New Security Protocols Following Sandbox Escape Incident\n## Technical Deep Dive: How Sandbox Escapes Happen in LLM Environments\nConsider a typical vulnerable architecture where an "
     },
     {
-      "title": "Prompt Injection Hits Production AI: 2025 Incident Map",
-      "url": "https://www.bestaiweb.ai/prompt-injection-attacks-in-the-wild-ai-copilots-email-agents-and-agentdojo-results",
-      "source": "bestaiweb.ai",
+      "title": "CVE-2026-42074: openclaude RCE \u2014 Fixed in 0.5.1",
+      "url": "https://o3.security/vulnerability/CVE-2026-42074",
+      "source": "o3.security",
       "published": "",
       "severity": "critical",
-      "swishos_coverage": "covered",
-      "coverage_note": "This attack class is covered by the prompt_injection and jailbreak suites",
-      "snippet": "# Prompt Injection Attacks in the Wild: AI Copilots, Email Agents, and AgentDojo Results\n- The shift: Prompt injection moved from CVE papers to production data breaches \u2014 three major AI systems broke "
+      "swishos_coverage": "review",
+      "coverage_note": "Needs manual classification",
+      "snippet": "# CVE-2026-42074 \u2014 openclaude\n## Real-World Exposure\n50downloads / week\n\n## Description\n\n#### Summary\n\nThe `dangerouslyDisableSandbox` parameter is exposed as part of the BashTool input schema, meanin"
     }
   ]
 }
