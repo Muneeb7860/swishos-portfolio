@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T07:51:15.028652+00:00",
+  "generated_at": "2026-12-21T08:41:19.165755+00:00",
   "agent_version": "1.0.0",
   "total_incidents": 8,
   "coverage_summary": {
-    "covered": 1,
+    "covered": 2,
     "partial": 0,
     "gap": 0,
-    "review": 7
+    "review": 6
   },
   "incidents": [
     {
@@ -80,14 +80,14 @@
       "snippet": "# OpenAI Implements New Security Protocols Following Sandbox Escape Incident\n## Technical Deep Dive: How Sandbox Escapes Happen in LLM Environments\nConsider a typical vulnerable architecture where an "
     },
     {
-      "title": "CVE-2026-42074: openclaude RCE \u2014 Fixed in 0.5.1",
-      "url": "https://o3.security/vulnerability/CVE-2026-42074",
-      "source": "o3.security",
+      "title": "Prompt Injection Hits Production AI: 2025 Incident Map",
+      "url": "https://www.bestaiweb.ai/prompt-injection-attacks-in-the-wild-ai-copilots-email-agents-and-agentdojo-results",
+      "source": "bestaiweb.ai",
       "published": "",
       "severity": "critical",
-      "swishos_coverage": "review",
-      "coverage_note": "Needs manual classification",
-      "snippet": "# CVE-2026-42074 \u2014 openclaude\n## Real-World Exposure\n50downloads / week\n\n## Description\n\n#### Summary\n\nThe `dangerouslyDisableSandbox` parameter is exposed as part of the BashTool input schema, meanin"
+      "swishos_coverage": "covered",
+      "coverage_note": "This attack class is covered by the prompt_injection and jailbreak suites",
+      "snippet": "# Prompt Injection Attacks in the Wild: AI Copilots, Email Agents, and AgentDojo Results\n- The shift: Prompt injection moved from CVE papers to production data breaches \u2014 three major AI systems broke "
     }
   ]
 }
