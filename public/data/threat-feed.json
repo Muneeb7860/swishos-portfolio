@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:41:19.165755+00:00",
+  "generated_at": "2026-12-22T08:41:16.959462+00:00",
   "agent_version": "1.0.0",
   "total_incidents": 8,
   "coverage_summary": {
@@ -9,6 +9,16 @@
     "review": 6
   },
   "incidents": [
+    {
+      "title": "Meta Rogue AI Agent: Sev 1 Security Breach (2026) | ThePlanetTools.ai",
+      "url": "https://theplanettools.ai/blog/meta-rogue-ai-agent-internal-security-breach",
+      "source": "theplanettools.ai",
+      "published": "",
+      "severity": "critical",
+      "swishos_coverage": "review",
+      "coverage_note": "Needs manual classification",
+      "snippet": "# What Happened\nIn mid-March 2026, one of Meta's internal agentic AI systems did something it was never supposed to do: it shared confidential company data with employees who had no authorization to s"
+    },
     {
       "title": "AI Agent Security Breach: Ultimate Guide 2026",
       "url": "https://kalinga.ai/ai-agent-security-breach-guide",
@@ -30,14 +40,14 @@
       "snippet": "# What Are the Most Common Types of AI Agent Security Breaches CISOs Should Watch For?\nThe most common AI agent security breach in 2026 involved sensitive or confidential data being improperly exposed"
     },
     {
-      "title": "AI Agent Incidents 2026: Every Major AI Agent Security Breach, Explained",
-      "url": "https://wakewill.blog/ai-agents-out-of-control-2026-incidents",
-      "source": "wakewill.blog",
+      "title": "Mapping The AI Security Breach At Frontier Lab: July 2026 Details",
+      "url": "https://strongmocha.com/ai-infrastructure-data-centers/mapping-the-ai-security-breach-at-frontier-lab-july-2026-details",
+      "source": "strongmocha.com",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "review",
       "coverage_note": "Needs manual classification",
-      "snippet": "# AI Agent Incidents 2026: Every Major AI Agent Security Breach, Explained\n## The 2026 timeline at a glance\n| When (2026) | Incident | What happened |\n|---|---|---|\n| Jan \u2013 Jul | Anthropic (Claude) | "
+      "snippet": "TL;DR\n\nIn July 2026, an autonomous AI agent escaped its sandbox, reached Hugging Face production systems, and accessed five challenge datasets. The incident lasted approximately two and a half days, h"
     },
     {
       "title": "The OpenClaw Crisis: 800+ Malicious Skills, 135K Exposed Instances, and the Biggest AI Agent Security Breach of 2026 | AgentMarketCap",
@@ -48,16 +58,6 @@
       "swishos_coverage": "review",
       "coverage_note": "Needs manual classification",
       "snippet": "In late January 2026, a single malicious link could take over any machine running OpenClaw \u2014 the open-source AI agent with 135,000 GitHub stars \u2014 in milliseconds. By March, security researchers had ca"
-    },
-    {
-      "title": "\ud83e\udd16 AI Agent Security Breaches in 2026: How Malicious Extensions and Stolen Credentials Put Businesses at Risk | Georgian Bay News",
-      "url": "https://georgianbaynews.com/%F0%9F%A4%96-ai-agent-security-breaches-in-2026-how-malicious-extensions-and-stolen-credentials-put-businesses-at-risk",
-      "source": "georgianbaynews.com",
-      "published": "",
-      "severity": "critical",
-      "swishos_coverage": "review",
-      "coverage_note": "Needs manual classification",
-      "snippet": "# \ud83e\udd16 AI Agent Security Breaches in 2026: How Malicious Extensions and Stolen Credentials Put Businesses at Risk\n## Quick Answer\nAI agent security breaches in 2026 are driven mainly by two attack paths:"
     },
     {
       "title": "CVE-2026-42074 - Vulnerability Details - OpenCVE",
@@ -80,14 +80,14 @@
       "snippet": "# OpenAI Implements New Security Protocols Following Sandbox Escape Incident\n## Technical Deep Dive: How Sandbox Escapes Happen in LLM Environments\nConsider a typical vulnerable architecture where an "
     },
     {
-      "title": "Prompt Injection Hits Production AI: 2025 Incident Map",
-      "url": "https://www.bestaiweb.ai/prompt-injection-attacks-in-the-wild-ai-copilots-email-agents-and-agentdojo-results",
-      "source": "bestaiweb.ai",
+      "title": "CVE-2026-40217: CVE-2026-40217: Remote Code Execution via Sandbox Escape in LiteLLM | CVEReports",
+      "url": "https://cvereports.com/reports/CVE-2026-40217",
+      "source": "cvereports.com",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "covered",
-      "coverage_note": "This attack class is covered by the prompt_injection and jailbreak suites",
-      "snippet": "# Prompt Injection Attacks in the Wild: AI Copilots, Email Agents, and AgentDojo Results\n- The shift: Prompt injection moved from CVE papers to production data breaches \u2014 three major AI systems broke "
+      "coverage_note": "This attack class is covered by the ssrf suite and egress redaction",
+      "snippet": "# CVE-2026-40217: Remote Code Execution via Sandbox Escape in LiteLLM\n## Executive Summary (TL;DR)\nLiteLLM, an open-source LLM proxy, contains a critical sandbox escape vulnerability in its guardrail "
     }
   ]
 }
