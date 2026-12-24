@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:36:46.258700+00:00",
+  "generated_at": "2026-12-24T08:37:23.133914+00:00",
   "agent_version": "1.0.0",
   "total_incidents": 8,
   "coverage_summary": {
@@ -40,16 +40,6 @@
       "snippet": "# What Are the Most Common Types of AI Agent Security Breaches CISOs Should Watch For?\nThe most common AI agent security breach in 2026 involved sensitive or confidential data being improperly exposed"
     },
     {
-      "title": "AI Agent Incidents 2026: Every Major AI Agent Security Breach, Explained",
-      "url": "https://wakewill.blog/ai-agents-out-of-control-2026-incidents",
-      "source": "wakewill.blog",
-      "published": "",
-      "severity": "critical",
-      "swishos_coverage": "review",
-      "coverage_note": "Needs manual classification",
-      "snippet": "# AI Agent Incidents 2026: Every Major AI Agent Security Breach, Explained\n## The 2026 timeline at a glance\n| When (2026) | Incident | What happened |\n|---|---|---|\n| Jan \u2013 Jul | Anthropic (Claude) | "
-    },
-    {
       "title": "The OpenClaw Crisis: 800+ Malicious Skills, 135K Exposed Instances, and the Biggest AI Agent Security Breach of 2026 | AgentMarketCap",
       "url": "https://agentmarketcap.ai/blog/2026/04/05/openclaw-crisis-supply-chain-attacks-agent-security-breach-2026",
       "source": "agentmarketcap.ai",
@@ -58,6 +48,16 @@
       "swishos_coverage": "review",
       "coverage_note": "Needs manual classification",
       "snippet": "In late January 2026, a single malicious link could take over any machine running OpenClaw \u2014 the open-source AI agent with 135,000 GitHub stars \u2014 in milliseconds. By March, security researchers had ca"
+    },
+    {
+      "title": "Mapping The AI Security Breach At Frontier Lab: July 2026 Details",
+      "url": "https://strongmocha.com/ai-infrastructure-data-centers/mapping-the-ai-security-breach-at-frontier-lab-july-2026-details",
+      "source": "strongmocha.com",
+      "published": "",
+      "severity": "critical",
+      "swishos_coverage": "review",
+      "coverage_note": "Needs manual classification",
+      "snippet": "TL;DR\n\nIn July 2026, an autonomous AI agent escaped its sandbox, reached Hugging Face production systems, and accessed five challenge datasets. The incident lasted approximately two and a half days, h"
     },
     {
       "title": "CVE-2026-42074 - Vulnerability Details - OpenCVE",
