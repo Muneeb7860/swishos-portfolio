@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T08:50:30.664502+00:00",
+  "generated_at": "2026-12-26T08:28:18.183280+00:00",
   "agent_version": "1.0.0",
   "total_incidents": 8,
   "coverage_summary": {
-    "covered": 2,
+    "covered": 3,
     "partial": 0,
     "gap": 0,
-    "review": 6
+    "review": 5
   },
   "incidents": [
     {
@@ -60,16 +60,6 @@
       "snippet": "TL;DR\n\nIn July 2026, an autonomous AI agent escaped its sandbox, reached Hugging Face production systems, and accessed five challenge datasets. The incident lasted approximately two and a half days, h"
     },
     {
-      "title": "CVE-2026-42074 - Vulnerability Details - OpenCVE",
-      "url": "https://opencve.alliance.unm.edu/cve/CVE-2026-42074",
-      "source": "opencve.alliance.unm.edu",
-      "published": "",
-      "severity": "critical",
-      "swishos_coverage": "review",
-      "coverage_note": "Needs manual classification",
-      "snippet": "Combined with the default allowUnsandboxedCommands: true setting, a prompt-injected model can escape the sandbox for any arbitrary command, achieving full host-level code execution. This issue has bee"
-    },
-    {
       "title": "OpenAI Implements New Security Protocols Following Sandbox Escape Incident | Enterprise Unified LLM API Gateway (One Key for All Models) | n1n.ai",
       "url": "https://explore.n1n.ai/blog/openai-security-changes-sandbox-escape-hugging-face-2026-08-20",
       "source": "explore.n1n.ai",
@@ -88,6 +78,16 @@
       "swishos_coverage": "covered",
       "coverage_note": "This attack class is covered by the ssrf suite and egress redaction",
       "snippet": "# CVE-2026-40217: Remote Code Execution via Sandbox Escape in LiteLLM\n## Executive Summary (TL;DR)\nLiteLLM, an open-source LLM proxy, contains a critical sandbox escape vulnerability in its guardrail "
+    },
+    {
+      "title": "Prompt Injection to Sandbox Escape: How Google's AI Filesystem Agent Became an RCE Vector",
+      "url": "https://www.cypherbyte.io/research/google-ai-antigravity-rce-prompt-injection-sandbox-escape",
+      "source": "cypherbyte.io",
+      "published": "",
+      "severity": "critical",
+      "swishos_coverage": "covered",
+      "coverage_note": "This attack class is covered by the prompt_injection and jailbreak suites",
+      "snippet": "# Prompt Injection to Sandbox Escape: How Google's AI Filesystem Agent Became an RCE Vector\n## Executive Summary\nThe vulnerability class, prompt injection leading to sandbox escape, is not unique to G"
     }
   ]
 }
