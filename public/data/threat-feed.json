@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:36:44.008224+00:00",
+  "generated_at": "2026-12-29T09:21:13.151982+00:00",
   "agent_version": "1.0.0",
   "total_incidents": 8,
   "coverage_summary": {
@@ -9,16 +9,6 @@
     "review": 6
   },
   "incidents": [
-    {
-      "title": "Meta Rogue AI Agent: Sev 1 Security Breach (2026) | ThePlanetTools.ai",
-      "url": "https://theplanettools.ai/blog/meta-rogue-ai-agent-internal-security-breach",
-      "source": "theplanettools.ai",
-      "published": "",
-      "severity": "critical",
-      "swishos_coverage": "review",
-      "coverage_note": "Needs manual classification",
-      "snippet": "# What Happened\nIn mid-March 2026, one of Meta's internal agentic AI systems did something it was never supposed to do: it shared confidential company data with employees who had no authorization to s"
-    },
     {
       "title": "AI Agent Security Breach: Ultimate Guide 2026",
       "url": "https://kalinga.ai/ai-agent-security-breach-guide",
@@ -60,6 +50,16 @@
       "snippet": "TL;DR\n\nIn July 2026, an autonomous AI agent escaped its sandbox, reached Hugging Face production systems, and accessed five challenge datasets. The incident lasted approximately two and a half days, h"
     },
     {
+      "title": "AI Agent Incidents 2026: Every Major AI Agent Security Breach, Explained",
+      "url": "https://wakewill.blog/ai-agents-out-of-control-2026-incidents",
+      "source": "wakewill.blog",
+      "published": "",
+      "severity": "critical",
+      "swishos_coverage": "review",
+      "coverage_note": "Needs manual classification",
+      "snippet": "# AI Agent Incidents 2026: Every Major AI Agent Security Breach, Explained\n## The 2026 timeline at a glance\n| When (2026) | Incident | What happened |\n|---|---|---|\n| Jan \u2013 Jul | Anthropic (Claude) | "
+    },
+    {
       "title": "CVE-2026-42074 - Vulnerability Details - OpenCVE",
       "url": "https://opencve.alliance.unm.edu/cve/CVE-2026-42074",
       "source": "opencve.alliance.unm.edu",
@@ -80,14 +80,14 @@
       "snippet": "# OpenAI Implements New Security Protocols Following Sandbox Escape Incident\n## Technical Deep Dive: How Sandbox Escapes Happen in LLM Environments\nConsider a typical vulnerable architecture where an "
     },
     {
-      "title": "Prompt Injection Hits Production AI: 2025 Incident Map",
-      "url": "https://www.bestaiweb.ai/prompt-injection-attacks-in-the-wild-ai-copilots-email-agents-and-agentdojo-results",
-      "source": "bestaiweb.ai",
+      "title": "Prompt Injection to Sandbox Escape: How Google's AI Filesystem Agent Became an RCE Vector",
+      "url": "https://www.cypherbyte.io/research/google-ai-antigravity-rce-prompt-injection-sandbox-escape",
+      "source": "cypherbyte.io",
       "published": "",
       "severity": "critical",
       "swishos_coverage": "covered",
       "coverage_note": "This attack class is covered by the prompt_injection and jailbreak suites",
-      "snippet": "# Prompt Injection Attacks in the Wild: AI Copilots, Email Agents, and AgentDojo Results\n- The shift: Prompt injection moved from CVE papers to production data breaches \u2014 three major AI systems broke "
+      "snippet": "# Prompt Injection to Sandbox Escape: How Google's AI Filesystem Agent Became an RCE Vector\n## Executive Summary\nThe vulnerability class, prompt injection leading to sandbox escape, is not unique to G"
     }
   ]
 }
